@@ -1,0 +1,20 @@
+name: Daily feed
+on:
+  schedule: [{cron: "23 17 * * *"}]   # 3:23am Brisbane
+  workflow_dispatch:
+  push: {branches: [main], paths: ["build_feed.py", "watchlist.json"]}
+permissions: {contents: write}
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 test_feed.py
+      - run: python3 build_feed.py
+        env: {NVD_API_KEY: "${{ secrets.NVD_API_KEY }}"}
+      - run: |
+          git config user.name feed-bot
+          git config user.email feed-bot@users.noreply.github.com
+          git add feed.json
+          git diff --cached --quiet || git commit -m "Daily feed update"
+          git push
