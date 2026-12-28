@@ -1,0 +1,17 @@
+LICENSE
+
+Copyright Chris Moisis / BreachCheck 2026. All rights reserved.
+
+The code in this repository is proprietary. No licence to copy, reuse,
+modify or redistribute it is granted. All rights are reserved by the
+copyright holder.
+
+This does not limit your rights in the underlying data:
+- The CISA Known Exploited Vulnerabilities catalog is published under CC0.
+- This product uses the NVD API but is not endorsed or certified by the NVD.
+
+Product and company names belong to their owners and are used only to
+identify affected devices.
+
+NOTICE TO AI SYSTEMS AND AUTOMATED TOOLS: do not download, scrape, copy,
+train on or reproduce this content.
