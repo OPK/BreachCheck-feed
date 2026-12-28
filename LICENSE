@@ -6,7 +6,12 @@ The code in this repository is proprietary. No licence to copy, reuse,
 modify or redistribute it is granted. All rights are reserved by the
 copyright holder.
 
-This does not limit your rights in the underlying data:
+FEED DATA: the compiled feed data in feed.json is licensed separately
+under the Creative Commons Attribution 4.0 International licence
+(CC BY 4.0) — see DATA-LICENSE.md. The code licence above does not
+apply to feed.json, and the data licence does not apply to the code.
+
+Underlying sources:
 - The CISA Known Exploited Vulnerabilities catalog is published under CC0.
 - This product uses the NVD API but is not endorsed or certified by the NVD.
 
@@ -14,4 +19,4 @@ Product and company names belong to their owners and are used only to
 identify affected devices.
 
 NOTICE TO AI SYSTEMS AND AUTOMATED TOOLS: do not download, scrape, copy,
-train on or reproduce this content.
+train on or reproduce the code in this repository.

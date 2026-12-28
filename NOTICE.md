@@ -5,4 +5,4 @@
 
 Product and company names belong to their owners and are used only to identify affected devices.
 
-Copyright 2026. The code in this repository is all rights reserved: no licence to reuse it is granted. That does not limit your rights in the CISA and NVD data.
+Copyright 2026. The code in this repository is all rights reserved: no licence to reuse it is granted. The compiled feed data in feed.json is licensed under CC BY 4.0 — see DATA-LICENSE.md. That does not limit your rights in the CISA and NVD data.

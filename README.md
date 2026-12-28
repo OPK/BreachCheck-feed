@@ -5,6 +5,8 @@ A daily list of device models with flaws known to be exploited. `feed.json` is t
 This project builds the list using CISA KEV data, the NVD API and the hand-kept `watchlist.json`. Any matching errors are ours. See NOTICE.md.
 This product uses the NVD API but is not endorsed or certified by the NVD.
 
+The compiled list in `feed.json` is licensed under CC BY 4.0 — see DATA-LICENSE.md. The code is all rights reserved — see LICENSE.
+
 ## Turn it on
 1. Create a **public** GitHub repo called `breachcheck-feed`, with `main` as the branch.
 2. Add these files. The job starts when `build_feed.py` reaches `main`.
